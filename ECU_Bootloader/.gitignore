@@ -1,0 +1,8 @@
+/Debug_FLASH/
+/Release_FLASH/
+/Debug_RAM/
+/Release_RAM/
+/out/
+/.metadata/
+/.settings/language.settings.xml
+*.bak
